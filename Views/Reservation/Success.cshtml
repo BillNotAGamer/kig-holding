@@ -6,7 +6,36 @@
     ViewData["MetaDescription"] = "Thông tin đặt bàn của bạn đã được ghi nhận tại Truyền Thuyết Champong và đang chờ xác nhận từ nhà hàng.";
 
     var hotlineHref = $"tel:{Model.Hotline.Replace(" ", string.Empty)}";
+    var metaPixelEventId = $"reservation-{Model.ReservationId:N}";
 }
+
+@section Head {
+    <!-- Meta Pixel Code: Schedule = đặt bàn thành công (dùng để tối ưu quảng cáo đặt bàn) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '28048052098160292');
+    fbq('track', 'PageView');
+    fbq('track', 'Schedule', {
+        content_name: @Json.Serialize(Model.BranchName),
+        content_category: 'reservation',
+        num_guests: @Model.GuestCount
+    }, { eventID: @Json.Serialize(metaPixelEventId) });
+    </script>
+    <!-- End Meta Pixel Code -->
+}
+
+<noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=28048052098160292&ev=Schedule&noscript=1"
+         alt="" />
+</noscript>
 
 <main data-reservation-page="success" class="reservation-page--dark">
     <div hidden
