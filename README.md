@@ -2,13 +2,17 @@
 
 KIG Holding is a corporate and hospitality platform that connects brand discovery with practical dining decisions. Guests can browse menus, find branches, and send reservation requests. The same application gives staff a workspace for maintaining venue information, publishing content, reviewing inquiries, and managing reservation policies.
 
-![KIG Holding experience map connecting menu and venue discovery to a branch-aware reservation request and staff review](assets/readme/hospitality-experience.webp)
+![KIG Holding corporate and multi-brand hospitality platform combining a featured restaurant brand view, guest reservation request form, and staff branch-policy calendar](assets/readme/kig-platform-hero.webp)
 
-_Conceptual illustration of the guest journey and the staff workflow behind it._
+_KIG Holding platform overview compiled from cleared BILLY Museum hospitality-platform case-study excerpts (Vietnamese UI): featured restaurant brand `Truyền Thuyết Champong` (left), alongside fictional guest reservation intake and staff policy-calendar demonstrations (right). No employee portraits are shown._
 
 ## A shared platform for distinct venues
 
 Corporate pages introduce the organization and its hospitality concepts. Guests can move from that overview to menu groups and branch listings, then request a table for a specific venue, date, and party size. Contact and franchise inquiries have a separate intake path. Staff can maintain the material guests see and review the requests those pages generate.
+
+![Detailed side-by-side view of KIG Holding's guest reservation request form and staff branch-policy calendar with fictional data](assets/readme/kig-menu-reservation.webp)
+
+_Closer view of the isolated demonstration workflow (Vietnamese UI, fictional branch `Chi nhánh Mẫu · Phố Mây` and fictional records): submitting records a pending request subject to branch-policy evaluation and staff review, not an instant confirmed reservation._
 
 ## Engineering the hospitality workflow
 
